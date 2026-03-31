@@ -1,0 +1,3371 @@
+[
+  {
+    "category": "Respiratory",
+    "condition": "Common Cold",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "cold",
+        "description": "A viral upper respiratory tract infection that primarily affects the nose and throat.",
+        "medical_background": "Common cold is usually caused by rhinoviruses and spreads through respiratory droplets or direct contact.",
+        "common_causes": [
+          "Rhinovirus infection",
+          "Seasonal viral infections",
+          "Close contact with infected individuals"
+        ],
+        "associated_risks": [
+          "Sinus infection",
+          "Ear infection",
+          "Temporary breathing discomfort"
+        ],
+        "when_serious": "If symptoms worsen, persist beyond 10 days, or are accompanied by high fever or chest pain."
+      },
+      {
+        "name": "runny nose",
+        "description": "Excess drainage from the nasal passages, often clear or slightly thick mucus.",
+        "medical_background": "Occurs due to inflammation of nasal lining caused by viral infection or allergens.",
+        "common_causes": [
+          "Viral infections",
+          "Allergic reactions",
+          "Cold weather exposure"
+        ],
+        "associated_risks": [
+          "Nasal irritation",
+          "Dehydration (if excessive fluid loss)"
+        ],
+        "when_serious": "If discharge becomes thick green/yellow with facial pain or fever."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Steam inhalation to relieve nasal congestion",
+        "Drink warm fluids such as herbal tea or soup",
+        "Ensure adequate rest to support immune response"
+      ],
+      "healthy_tips": [
+        "Cover nose and mouth in dusty environments",
+        "Maintain proper hand hygiene"
+      ],
+      "medication": [
+        {
+          "name": "Antihistamine (OTC)",
+          "use": "Reduces sneezing, nasal discharge, and allergic symptoms",
+          "avoid_if": [
+            "Driving or operating heavy machinery",
+            "Severe drowsiness"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold drinks",
+        "Avoid close contact with vulnerable individuals"
+      ],
+      "doctor_when": [
+        "Cold symptoms last more than 5\u20137 days",
+        "High fever develops",
+        "Severe sinus pain occurs"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "condition": "Cough",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "cough",
+        "description": "A reflex action that clears the throat and airways of mucus, irritants, or foreign particles.",
+        "medical_background": "Cough occurs when sensory nerves in the respiratory tract are stimulated due to infection, inflammation, or irritation.",
+        "common_causes": [
+          "Viral respiratory infections",
+          "Allergic reactions",
+          "Air pollution or smoke exposure",
+          "Post-nasal drip"
+        ],
+        "associated_risks": [
+          "Throat irritation",
+          "Sleep disturbance",
+          "Chest discomfort"
+        ],
+        "when_serious": "If cough persists more than 2\u20133 weeks, produces blood, or is associated with chest pain or breathing difficulty."
+      },
+      {
+        "name": "dry cough",
+        "description": "A non-productive cough that does not produce mucus or phlegm.",
+        "medical_background": "Dry cough is often caused by viral infections, throat irritation, asthma, or allergic reactions.",
+        "common_causes": [
+          "Viral infections",
+          "Asthma",
+          "Allergic conditions",
+          "Environmental irritants"
+        ],
+        "associated_risks": [
+          "Persistent throat irritation",
+          "Voice strain",
+          "Fatigue from repeated coughing"
+        ],
+        "when_serious": "If dry cough is persistent, worsens at night, or is accompanied by wheezing or shortness of breath."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Drink warm water to soothe the throat",
+        "Honey with ginger to reduce throat irritation",
+        "Rest the voice and avoid excessive talking"
+      ],
+      "healthy_tips": [
+        "Avoid exposure to smoke or polluted air",
+        "Maintain adequate hydration"
+      ],
+      "medication": [
+        {
+          "name": "Cough syrup (OTC)",
+          "use": "Helps suppress cough reflex and soothe throat irritation",
+          "avoid_if": [
+            "Operating heavy machinery",
+            "If causing excessive drowsiness"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold air exposure",
+        "Avoid smoking or secondhand smoke"
+      ],
+      "doctor_when": [
+        "Cough lasts more than 1\u20132 weeks",
+        "Cough produces blood",
+        "Breathing difficulty develops",
+        "High fever accompanies cough"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Loose Motion (Diarrhea)",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "loose motion",
+        "description": "Frequent passage of loose or watery stools occurring more than three times per day.",
+        "medical_background": "Loose motion occurs when the intestines are unable to absorb fluids properly, often due to infection or irritation.",
+        "common_causes": [
+          "Viral gastroenteritis",
+          "Bacterial infection",
+          "Food contamination",
+          "Food intolerance"
+        ],
+        "associated_risks": [
+          "Dehydration",
+          "Electrolyte imbalance",
+          "Weakness"
+        ],
+        "when_serious": "If diarrhea lasts more than 48 hours, contains blood, or is accompanied by high fever or severe dehydration."
+      },
+      {
+        "name": "diarrhea",
+        "description": "A digestive condition characterized by loose, watery stools and increased bowel frequency.",
+        "medical_background": "Often caused by infections, digestive disorders, or reactions to contaminated food and water.",
+        "common_causes": [
+          "Contaminated food or water",
+          "Antibiotic use",
+          "Irritable bowel syndrome (IBS)",
+          "Parasitic infection"
+        ],
+        "associated_risks": [
+          "Dehydration",
+          "Nutrient loss",
+          "Fatigue"
+        ],
+        "when_serious": "If symptoms include blood in stool, severe abdominal pain, or signs of dehydration (dry mouth, dizziness)."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Drink ORS solution frequently to prevent dehydration",
+        "Eat soft foods like rice and banana",
+        "Rest adequately"
+      ],
+      "healthy_tips": [
+        "Drink clean and safe water",
+        "Maintain hand hygiene"
+      ],
+      "medication": [
+        {
+          "name": "ORS",
+          "use": "Replaces lost fluids and electrolytes",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid street food",
+        "Avoid dairy products during active diarrhea"
+      ],
+      "doctor_when": [
+        "Lasts more than 2 days",
+        "Severe weakness develops",
+        "Signs of dehydration appear"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Vomiting",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "vomiting",
+        "description": "The forceful expulsion of stomach contents through the mouth.",
+        "medical_background": "Vomiting is triggered by stimulation of the vomiting center in the brain, often due to gastrointestinal irritation or infection.",
+        "common_causes": [
+          "Food poisoning",
+          "Viral gastroenteritis",
+          "Motion sickness",
+          "Pregnancy (morning sickness)"
+        ],
+        "associated_risks": [
+          "Dehydration",
+          "Electrolyte imbalance",
+          "Esophageal irritation"
+        ],
+        "when_serious": "If vomiting persists more than 24 hours, contains blood, or is accompanied by severe abdominal pain."
+      },
+      {
+        "name": "nausea",
+        "description": "An unpleasant sensation in the stomach that often precedes vomiting.",
+        "medical_background": "Nausea is commonly linked to digestive disturbances or nervous system stimulation.",
+        "common_causes": [
+          "Gastric irritation",
+          "Anxiety",
+          "Motion sickness",
+          "Food poisoning"
+        ],
+        "associated_risks": [
+          "Loss of appetite",
+          "Weakness",
+          "Dehydration if prolonged"
+        ],
+        "when_serious": "If persistent nausea is accompanied by severe headache, stiff neck, or dehydration."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Take small sips of water or electrolyte solution",
+        "Rest in upright position",
+        "Avoid solid food temporarily"
+      ],
+      "healthy_tips": [
+        "Eat slowly",
+        "Avoid strong odors or oily foods"
+      ],
+      "medication": [
+        {
+          "name": "ORS",
+          "use": "Maintains hydration and electrolyte balance",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid oily or spicy food",
+        "Avoid sudden movement"
+      ],
+      "doctor_when": [
+        "Persistent vomiting",
+        "Severe abdominal pain",
+        "Signs of dehydration"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Back Pain",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "back pain",
+        "description": "Discomfort or aching sensation felt in the upper, middle, or lower region of the back.",
+        "medical_background": "Back pain commonly results from strain or injury to muscles, ligaments, intervertebral discs, or spinal joints.",
+        "common_causes": [
+          "Muscle strain",
+          "Poor posture",
+          "Prolonged sitting",
+          "Heavy lifting",
+          "Degenerative spine conditions"
+        ],
+        "associated_risks": [
+          "Reduced mobility",
+          "Chronic pain",
+          "Muscle stiffness"
+        ],
+        "when_serious": "If pain persists more than 2 weeks, is severe, follows trauma, or is associated with numbness, weakness, or bladder/bowel changes."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply warm compress to relax muscles",
+        "Maintain proper sitting and standing posture",
+        "Avoid prolonged bed rest"
+      ],
+      "healthy_tips": [
+        "Stretch daily to improve flexibility",
+        "Strengthen core muscles",
+        "Use ergonomic chair support"
+      ],
+      "medication": [
+        {
+          "name": "Paracetamol",
+          "use": "Relieves mild to moderate pain",
+          "avoid_if": [
+            "Liver disease",
+            "Exceeding recommended dosage"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid heavy lifting",
+        "Avoid sudden twisting movements"
+      ],
+      "doctor_when": [
+        "Pain lasts more than one week",
+        "Pain worsens progressively",
+        "Numbness or weakness develops"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Lower Back Pain",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "lower back pain",
+        "description": "Pain localized in the lumbar region of the spine, just above the hips.",
+        "medical_background": "Lower back pain often involves the lumbar vertebrae, intervertebral discs, spinal nerves, or surrounding muscles and ligaments.",
+        "common_causes": [
+          "Muscle strain",
+          "Herniated disc",
+          "Sciatica",
+          "Poor posture",
+          "Sedentary lifestyle"
+        ],
+        "associated_risks": [
+          "Sciatic nerve compression",
+          "Reduced mobility",
+          "Chronic lumbar pain"
+        ],
+        "when_serious": "If pain radiates down the legs, causes numbness or weakness, or is associated with loss of bladder or bowel control."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply hot compress to relax tight muscles",
+        "Practice posture correction",
+        "Gentle stretching exercises"
+      ],
+      "healthy_tips": [
+        "Core strengthening exercises",
+        "Maintain healthy body weight",
+        "Avoid prolonged sitting"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Reduces inflammation and pain",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney problems"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid bending suddenly",
+        "Avoid lifting heavy objects without support"
+      ],
+      "doctor_when": [
+        "Pain radiates to legs",
+        "Persistent numbness or tingling",
+        "Severe pain after injury"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Neck Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "neck pain",
+        "description": "Discomfort, stiffness, or aching sensation in the cervical region of the spine.",
+        "medical_background": "Neck pain commonly results from muscle strain, ligament sprain, cervical disc issues, or poor posture affecting the cervical vertebrae.",
+        "common_causes": [
+          "Poor posture (tech neck)",
+          "Prolonged screen use",
+          "Muscle strain",
+          "Sleeping in awkward position",
+          "Cervical spondylosis"
+        ],
+        "associated_risks": [
+          "Reduced neck mobility",
+          "Tension headaches",
+          "Nerve compression in severe cases"
+        ],
+        "when_serious": "If pain radiates to arms, causes numbness or weakness, follows injury, or is associated with fever and stiffness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply warm compress to relax muscles",
+        "Perform gentle neck stretching exercises",
+        "Maintain neutral spine posture"
+      ],
+      "healthy_tips": [
+        "Correct sitting posture",
+        "Take regular breaks during screen use",
+        "Adjust monitor to eye level"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Relieves mild to moderate neck discomfort",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney issues"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid sudden neck movements",
+        "Avoid heavy lifting",
+        "Avoid sleeping without proper pillow support"
+      ],
+      "doctor_when": [
+        "Pain persists beyond 1 week",
+        "Pain spreads to arms",
+        "Numbness or weakness develops"
+      ]
+    }
+  },
+  {
+    "category": "Neurological",
+    "condition": "Headache",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "headache",
+        "description": "Pain or pressure sensation in the head, scalp, or forehead region.",
+        "medical_background": "Headaches may result from tension in muscles, vascular changes, neurological triggers, dehydration, or stress-related mechanisms.",
+        "common_causes": [
+          "Tension or stress",
+          "Dehydration",
+          "Sleep deprivation",
+          "Eye strain",
+          "Migraine disorder"
+        ],
+        "associated_risks": [
+          "Reduced concentration",
+          "Light sensitivity",
+          "Chronic tension headaches"
+        ],
+        "when_serious": "If sudden severe headache occurs, is accompanied by vision changes, confusion, stiff neck, or neurological weakness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Rest in a quiet, dark room",
+        "Maintain adequate hydration",
+        "Apply cold or warm compress to head"
+      ],
+      "healthy_tips": [
+        "Reduce screen time",
+        "Maintain regular sleep schedule",
+        "Manage stress through relaxation techniques"
+      ],
+      "medication": [
+        {
+          "name": "Paracetamol",
+          "use": "Relieves mild headache pain",
+          "avoid_if": [
+            "Excessive daily use",
+            "Liver disease"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid loud noise",
+        "Avoid skipping meals",
+        "Limit caffeine intake"
+      ],
+      "doctor_when": [
+        "Severe headache",
+        "Headache lasting more than 3 days",
+        "Frequent recurring headaches"
+      ]
+    }
+  },
+  {
+    "category": "Cardiac",
+    "condition": "Chest Pain (Possible Emergency)",
+    "severity": "Severe",
+    "symptoms": [
+      {
+        "name": "chest pain",
+        "description": "Pain, pressure, tightness, or discomfort felt in the chest area, which may spread to the arms, neck, jaw, back, or shoulders.",
+        "medical_background": "Chest pain may originate from the heart (cardiac), lungs (respiratory), muscles (musculoskeletal), digestive system, or anxiety-related causes. Cardiac-related chest pain is often due to reduced blood flow to the heart muscle (ischemia).",
+        "common_causes": [
+          "Heart attack (myocardial infarction)",
+          "Angina (reduced blood supply to heart)",
+          "Pulmonary embolism",
+          "Pneumonia",
+          "Gastroesophageal reflux (acid reflux)",
+          "Muscle strain"
+        ],
+        "associated_risks": [
+          "Heart muscle damage",
+          "Cardiac arrest",
+          "Respiratory failure",
+          "Life-threatening complications"
+        ],
+        "when_serious": "Immediate medical attention is required if chest pain is severe, crushing, spreads to arm/jaw, lasts more than a few minutes, or is accompanied by shortness of breath, sweating, nausea, or dizziness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Stop all physical activity immediately",
+        "Sit or lie down in a calm position",
+        "Loosen tight clothing"
+      ],
+      "healthy_tips": [
+        "Maintain heart-healthy lifestyle",
+        "Avoid smoking",
+        "Manage blood pressure and cholesterol",
+        "Exercise regularly (after medical clearance)"
+      ],
+      "medication": [],
+      "precautions": [
+        "Do NOT ignore chest pain",
+        "Do not self-medicate without medical advice",
+        "Avoid driving yourself if symptoms are severe"
+      ],
+      "doctor_when": [
+        "Immediate medical attention required"
+      ],
+      "emergency": [
+        "Call emergency services immediately",
+        "Seek urgent hospital care",
+        "If unconscious or not breathing, begin CPR if trained"
+      ]
+    }
+  },
+  {
+    "category": "Renal",
+    "condition": "Kidney Pain",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "kidney pain",
+        "description": "Pain felt in the flank area (lower back region below the ribs), usually on one or both sides of the spine.",
+        "medical_background": "Kidney pain typically arises from inflammation, obstruction, or infection affecting the kidneys. Unlike muscular back pain, it is deeper and may be associated with urinary symptoms.",
+        "common_causes": [
+          "Kidney stones",
+          "Urinary tract infection (UTI)",
+          "Kidney infection (pyelonephritis)",
+          "Dehydration",
+          "Renal inflammation"
+        ],
+        "associated_risks": [
+          "Urinary obstruction",
+          "Kidney damage",
+          "Sepsis (in severe infection)",
+          "Recurrent stone formation"
+        ],
+        "when_serious": "If pain is severe and sudden, accompanied by fever, chills, nausea, blood in urine, or difficulty urinating."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Drink adequate water to maintain hydration",
+        "Rest and avoid strenuous activity",
+        "Apply warm compress to relieve discomfort"
+      ],
+      "healthy_tips": [
+        "Limit salt intake",
+        "Maintain adequate daily fluid intake",
+        "Avoid excessive protein if advised by doctor"
+      ],
+      "medication": [
+        {
+          "name": "Paracetamol",
+          "use": "Relieves mild to moderate pain",
+          "avoid_if": [
+            "Chronic kidney disease",
+            "Exceeding recommended dosage"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid dehydration",
+        "Avoid self-medicating with strong painkillers (NSAIDs) without advice",
+        "Avoid delaying medical evaluation if symptoms worsen"
+      ],
+      "doctor_when": [
+        "Blood in urine",
+        "High fever develops",
+        "Persistent or worsening pain",
+        "Difficulty passing urine"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "condition": "Stress",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "stress",
+        "description": "A psychological and physical response to demanding or challenging situations that exceed an individual\u2019s coping ability.",
+        "medical_background": "Stress activates the body's 'fight or flight' response, releasing hormones such as cortisol and adrenaline, which increase heart rate and alertness. Chronic stress can affect multiple body systems.",
+        "common_causes": [
+          "Work pressure",
+          "Academic demands",
+          "Financial concerns",
+          "Relationship issues",
+          "Major life changes"
+        ],
+        "associated_risks": [
+          "Sleep disturbance",
+          "Headaches",
+          "Digestive problems",
+          "Anxiety disorders",
+          "High blood pressure"
+        ],
+        "when_serious": "If stress leads to panic attacks, persistent insomnia, depression, chest pain, or interferes significantly with daily functioning."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Practice deep breathing exercises",
+        "Engage in relaxation techniques such as meditation",
+        "Take short breaks during work",
+        "Maintain a consistent sleep routine"
+      ],
+      "healthy_tips": [
+        "Exercise regularly",
+        "Maintain a balanced diet",
+        "Stay socially connected",
+        "Limit caffeine intake"
+      ],
+      "medication": [
+        {
+          "name": "Herbal supplements",
+          "use": "May reduce mild stress symptoms",
+          "avoid_if": [
+            "Severe anxiety disorder",
+            "If taking other prescription psychiatric medications without medical advice"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid overworking",
+        "Avoid isolating yourself",
+        "Avoid excessive alcohol or substance use"
+      ],
+      "doctor_when": [
+        "Stress affects daily life",
+        "Persistent anxiety or low mood develops",
+        "Physical symptoms worsen",
+        "Thoughts of self-harm occur"
+      ]
+    }
+  },
+  {
+    "category": "Allergy",
+    "condition": "Allergic Reaction",
+    "severity": "Mild to Moderate",
+    "symptoms": [
+      {
+        "name": "allergy",
+        "description": "An exaggerated immune system response to substances that are normally harmless, such as pollen, dust, food, or medications.",
+        "medical_background": "Allergic reactions occur when the immune system produces antibodies (IgE) against an allergen, triggering the release of histamine and other inflammatory chemicals.",
+        "common_causes": [
+          "Pollen",
+          "Dust mites",
+          "Animal dander",
+          "Certain foods (nuts, shellfish, milk)",
+          "Medications",
+          "Insect stings"
+        ],
+        "associated_risks": [
+          "Chronic inflammation",
+          "Asthma flare-ups",
+          "Anaphylaxis (severe allergic reaction)"
+        ],
+        "when_serious": "If symptoms include difficulty breathing, throat swelling, dizziness, or sudden drop in blood pressure."
+      },
+      {
+        "name": "itching",
+        "description": "An uncomfortable sensation on the skin that triggers the urge to scratch.",
+        "medical_background": "Itching during allergic reactions is caused by histamine release, which stimulates nerve endings in the skin.",
+        "common_causes": [
+          "Skin allergy",
+          "Contact dermatitis",
+          "Food allergy",
+          "Drug reaction"
+        ],
+        "associated_risks": [
+          "Skin damage from scratching",
+          "Secondary bacterial infection"
+        ],
+        "when_serious": "If itching is accompanied by widespread swelling or breathing difficulty."
+      },
+      {
+        "name": "rash",
+        "description": "Red, inflamed, or irritated patches of skin that may be itchy or swollen.",
+        "medical_background": "Allergic rashes result from immune-mediated inflammation affecting the skin.",
+        "common_causes": [
+          "Contact with irritants",
+          "Food allergens",
+          "Drug reactions",
+          "Environmental triggers"
+        ],
+        "associated_risks": [
+          "Skin infection",
+          "Worsening inflammation",
+          "Spread of rash"
+        ],
+        "when_serious": "If rash spreads rapidly, forms blisters, or is accompanied by fever or breathing difficulty."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Avoid known allergen exposure immediately",
+        "Wash affected skin area with mild soap and water",
+        "Apply cool compress to reduce itching",
+        "Use fragrance-free moisturizers"
+      ],
+      "healthy_tips": [
+        "Keep surroundings clean and dust-free",
+        "Use air filters if sensitive to airborne allergens",
+        "Read food labels carefully"
+      ],
+      "medication": [
+        {
+          "name": "Antihistamine (OTC)",
+          "use": "Reduces itching, swelling, and other allergic symptoms",
+          "avoid_if": [
+            "Operating heavy machinery",
+            "Driving if causing drowsiness"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid scratching to prevent skin damage",
+        "Avoid using harsh soaps or chemicals",
+        "Do not ignore symptoms that worsen"
+      ],
+      "doctor_when": [
+        "Swelling of lips, face, or throat",
+        "Breathing difficulty",
+        "Persistent or worsening rash",
+        "Signs of severe allergic reaction"
+      ],
+      "emergency": [
+        "Call emergency services immediately if breathing difficulty occurs",
+        "Seek urgent medical care if symptoms rapidly worsen"
+      ]
+    }
+  },
+  {
+    "category": "Dermatology",
+    "condition": "Skin Infection",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "skin infection",
+        "description": "An infection affecting the skin layers, resulting in redness, swelling, warmth, pain, or discharge.",
+        "medical_background": "Skin infections occur when bacteria, fungi, viruses, or parasites invade the skin through cuts, wounds, or weakened skin barriers.",
+        "common_causes": [
+          "Bacterial infection (e.g., Staphylococcus, Streptococcus)",
+          "Fungal infection",
+          "Poor hygiene",
+          "Contaminated surfaces",
+          "Untreated wounds"
+        ],
+        "associated_risks": [
+          "Spread to deeper tissues (cellulitis)",
+          "Abscess formation",
+          "Systemic infection (rare but serious)"
+        ],
+        "when_serious": "If the affected area rapidly enlarges, becomes very painful, produces pus, or is accompanied by fever or red streaks spreading from the area."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Keep the affected area clean and dry",
+        "Wash gently with mild soap and water",
+        "Avoid touching or scratching the infected area",
+        "Cover open wounds with sterile dressing"
+      ],
+      "healthy_tips": [
+        "Maintain proper personal hygiene",
+        "Keep nails trimmed",
+        "Avoid sharing personal items"
+      ],
+      "medication": [
+        {
+          "name": "Antiseptic cream",
+          "use": "Prevents bacterial spread and supports healing",
+          "avoid_if": [
+            "Deep open wounds without medical supervision",
+            "Allergic reaction to the product"
+          ]
+        }
+      ],
+      "precautions": [
+        "Do not share towels or clothing",
+        "Avoid tight clothing over infected area",
+        "Do not squeeze or puncture infected skin"
+      ],
+      "doctor_when": [
+        "Pus formation",
+        "High fever develops",
+        "Severe pain or swelling occurs",
+        "Infection spreads rapidly"
+      ]
+    }
+  },
+  {
+    "category": "Eye Health",
+    "condition": "Eye Strain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "eye pain",
+        "description": "Discomfort, aching, or pressure sensation in or around the eyes.",
+        "medical_background": "Eye pain related to strain is usually caused by overuse of eye muscles during prolonged visual tasks such as screen use or reading.",
+        "common_causes": [
+          "Prolonged screen exposure",
+          "Poor lighting conditions",
+          "Uncorrected vision problems",
+          "Extended reading or driving"
+        ],
+        "associated_risks": [
+          "Headaches",
+          "Blurred vision",
+          "Reduced concentration"
+        ],
+        "when_serious": "If eye pain is severe, associated with sudden vision loss, redness, swelling, or sensitivity to light."
+      },
+      {
+        "name": "eye strain",
+        "description": "Fatigue or discomfort of the eyes caused by prolonged focusing on visual tasks.",
+        "medical_background": "Eye strain (asthenopia) occurs when eye muscles become fatigued due to continuous focusing effort without adequate breaks.",
+        "common_causes": [
+          "Digital screen overuse",
+          "Reading in dim light",
+          "Poor posture while working",
+          "Dry eye syndrome"
+        ],
+        "associated_risks": [
+          "Dry eyes",
+          "Neck and shoulder tension",
+          "Temporary blurred vision"
+        ],
+        "when_serious": "If symptoms persist despite rest or are accompanied by persistent blurred vision or eye redness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Rest eyes regularly during screen use",
+        "Apply cold compress to reduce discomfort",
+        "Adjust screen brightness and contrast"
+      ],
+      "healthy_tips": [
+        "Follow the 20-20-20 rule (every 20 minutes, look 20 feet away for 20 seconds)",
+        "Ensure proper lighting while working",
+        "Blink frequently to prevent dryness"
+      ],
+      "medication": [
+        {
+          "name": "Lubricating eye drops",
+          "use": "Relieves dryness and soothes irritated eyes",
+          "avoid_if": [
+            "Active eye infection",
+            "Allergic reaction to ingredients"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid prolonged continuous screen use",
+        "Maintain proper posture",
+        "Avoid rubbing eyes"
+      ],
+      "doctor_when": [
+        "Vision changes",
+        "Persistent eye pain",
+        "Redness or discharge develops",
+        "Sudden visual disturbance"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Leg Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "leg pain",
+        "description": "Discomfort, aching, cramping, or soreness felt in any part of the leg including thigh, calf, or shin.",
+        "medical_background": "Leg pain commonly arises from muscle strain, ligament injury, nerve irritation, or circulation-related issues. It may involve muscles, bones, joints, or nerves.",
+        "common_causes": [
+          "Muscle strain or overuse",
+          "Dehydration",
+          "Prolonged standing",
+          "Minor injury",
+          "Poor circulation"
+        ],
+        "associated_risks": [
+          "Reduced mobility",
+          "Muscle stiffness",
+          "Chronic pain if untreated"
+        ],
+        "when_serious": "If pain is sudden and severe, associated with swelling, redness, warmth, numbness, weakness, or follows trauma."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Rest the affected leg",
+        "Apply warm compress to relax muscles",
+        "Elevate leg if mild swelling occurs",
+        "Gentle stretching after pain improves"
+      ],
+      "healthy_tips": [
+        "Stretch muscles before and after activity",
+        "Maintain proper hydration",
+        "Wear supportive footwear",
+        "Avoid prolonged standing"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Reduces mild to moderate pain",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney problems",
+            "Excessive long-term use"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid overuse or excessive physical activity",
+        "Avoid sudden intense exercise",
+        "Avoid ignoring persistent pain"
+      ],
+      "doctor_when": [
+        "Swelling or injury occurs",
+        "Pain persists more than 1 week",
+        "Numbness or weakness develops",
+        "Signs of deep vein thrombosis (calf swelling, redness, warmth)"
+      ]
+    }
+  },
+  {
+    "category": "Hair & Scalp",
+    "condition": "Hair Loss",
+    "severity": "Mild to Moderate",
+    "symptoms": [
+      {
+        "name": "hair loss",
+        "description": "Gradual or sudden shedding of hair from the scalp or other parts of the body.",
+        "medical_background": "Hair loss occurs when the normal hair growth cycle (anagen, catagen, telogen phases) is disrupted, leading to increased shedding or reduced regrowth.",
+        "common_causes": [
+          "Genetic predisposition (androgenetic alopecia)",
+          "Stress (telogen effluvium)",
+          "Nutritional deficiencies (iron, protein, vitamin D)",
+          "Hormonal imbalance",
+          "Thyroid disorders"
+        ],
+        "associated_risks": [
+          "Thinning hair",
+          "Psychological distress",
+          "Reduced self-confidence"
+        ],
+        "when_serious": "If hair loss is sudden, occurs in patches, is accompanied by scalp pain or redness, or associated with systemic symptoms like weight loss or fatigue."
+      },
+      {
+        "name": "hair fall",
+        "description": "Increased daily shedding of hair strands beyond the normal limit (typically more than 100 hairs per day).",
+        "medical_background": "Hair fall may occur due to stress, illness, medication side effects, or temporary hormonal changes.",
+        "common_causes": [
+          "Recent illness or fever",
+          "Post-pregnancy hormonal changes",
+          "Crash dieting",
+          "Scalp infections",
+          "Excessive heat styling"
+        ],
+        "associated_risks": [
+          "Hair thinning",
+          "Scalp sensitivity",
+          "Delayed regrowth"
+        ],
+        "when_serious": "If shedding continues for more than 3 months or results in visible bald patches."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Perform gentle scalp massage to improve circulation",
+        "Use mild, sulfate-free shampoo",
+        "Avoid tight hairstyles that pull on hair"
+      ],
+      "healthy_tips": [
+        "Maintain a protein-rich and balanced diet",
+        "Ensure adequate iron and vitamin intake",
+        "Manage stress effectively",
+        "Stay hydrated"
+      ],
+      "medication": [
+        {
+          "name": "Hair growth serum",
+          "use": "Supports hair regrowth and reduces shedding",
+          "avoid_if": [
+            "Scalp irritation",
+            "Allergic reaction to ingredients"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid excessive heat styling",
+        "Avoid harsh chemical treatments",
+        "Do not overbrush wet hair"
+      ],
+      "doctor_when": [
+        "Sudden hair loss",
+        "Patchy bald spots",
+        "Hair loss with fatigue or weight changes",
+        "Persistent scalp redness or itching"
+      ]
+    }
+  },
+  {
+    "category": "General",
+    "condition": "General Weakness",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "fatigue",
+        "description": "A persistent feeling of tiredness or lack of energy that does not improve significantly with rest.",
+        "medical_background": "Fatigue can result from physical exertion, inadequate sleep, nutritional deficiencies, hormonal imbalance, infections, or chronic medical conditions.",
+        "common_causes": [
+          "Sleep deprivation",
+          "Stress",
+          "Anemia",
+          "Viral infections",
+          "Thyroid imbalance",
+          "Poor nutrition"
+        ],
+        "associated_risks": [
+          "Reduced productivity",
+          "Difficulty concentrating",
+          "Mood changes",
+          "Weakened immune response"
+        ],
+        "when_serious": "If fatigue is severe, persistent for more than two weeks, or accompanied by weight loss, fever, chest pain, or shortness of breath."
+      },
+      {
+        "name": "weakness",
+        "description": "A reduced ability to perform physical tasks due to decreased muscle strength or energy.",
+        "medical_background": "Weakness may be muscular, neurological, metabolic, or systemic in origin and can occur temporarily after illness or due to chronic disease.",
+        "common_causes": [
+          "Dehydration",
+          "Electrolyte imbalance",
+          "Vitamin deficiency (B12, D)",
+          "Chronic stress",
+          "Post-illness recovery"
+        ],
+        "associated_risks": [
+          "Falls or injury",
+          "Reduced physical activity",
+          "Delayed recovery"
+        ],
+        "when_serious": "If weakness is sudden, one-sided, associated with slurred speech, vision changes, or inability to move a limb."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Ensure adequate rest and sleep",
+        "Eat balanced meals rich in protein, iron, and vitamins",
+        "Drink sufficient water daily",
+        "Engage in light physical activity if tolerated"
+      ],
+      "healthy_tips": [
+        "Maintain consistent sleep schedule",
+        "Avoid excessive caffeine",
+        "Manage stress levels",
+        "Take short breaks during work"
+      ],
+      "medication": [
+        {
+          "name": "Multivitamins",
+          "use": "Helps address mild nutritional deficiencies",
+          "avoid_if": [
+            "Excessive use beyond recommended dose",
+            "Underlying kidney disorders without medical advice"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid skipping meals",
+        "Avoid overexertion during recovery",
+        "Avoid ignoring persistent symptoms"
+      ],
+      "doctor_when": [
+        "Weakness persists more than two weeks",
+        "Sudden severe weakness",
+        "Unexplained weight loss",
+        "Associated chest pain or breathing difficulty"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "condition": "Anxiety",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "anxiety",
+        "description": "A persistent feeling of excessive worry, fear, or nervousness that may interfere with daily activities.",
+        "medical_background": "Anxiety involves heightened activation of the nervous system and increased release of stress hormones such as adrenaline and cortisol. In anxiety disorders, this response occurs even without real danger.",
+        "common_causes": [
+          "Chronic stress",
+          "Work or academic pressure",
+          "Relationship difficulties",
+          "Financial concerns",
+          "Genetic predisposition"
+        ],
+        "associated_risks": [
+          "Sleep disturbances",
+          "Irritability",
+          "Difficulty concentrating",
+          "Physical symptoms like rapid heartbeat"
+        ],
+        "when_serious": "If anxiety becomes persistent, uncontrollable, interferes with daily life, or causes severe physical symptoms."
+      },
+      {
+        "name": "overthinking",
+        "description": "Repetitive and excessive thinking about situations, often focusing on worst-case scenarios.",
+        "medical_background": "Overthinking is commonly associated with generalized anxiety and may involve cognitive distortions that amplify perceived threats.",
+        "common_causes": [
+          "Fear of failure",
+          "Uncertainty about the future",
+          "Perfectionism",
+          "Low self-confidence"
+        ],
+        "associated_risks": [
+          "Mental exhaustion",
+          "Sleep problems",
+          "Decision-making difficulty"
+        ],
+        "when_serious": "If intrusive thoughts become uncontrollable or lead to panic attacks or depressive symptoms."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Practice deep breathing exercises",
+        "Engage in mindfulness or meditation",
+        "Maintain a structured daily routine",
+        "Limit exposure to stress triggers"
+      ],
+      "healthy_tips": [
+        "Exercise regularly to reduce stress hormones",
+        "Ensure adequate sleep",
+        "Limit caffeine intake",
+        "Stay socially connected"
+      ],
+      "medication": [
+        {
+          "name": "Herbal calming supplements",
+          "use": "May help reduce mild anxiety symptoms",
+          "avoid_if": [
+            "Severe anxiety disorder without medical supervision",
+            "If taking prescribed psychiatric medication"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid excessive caffeine or energy drinks",
+        "Avoid self-medicating with alcohol",
+        "Avoid isolating yourself"
+      ],
+      "doctor_when": [
+        "Panic attacks occur",
+        "Anxiety interferes with work or relationships",
+        "Persistent sleep disturbance",
+        "Thoughts of self-harm"
+      ]
+    }
+  },
+  {
+    "category": "Cardiac",
+    "condition": "Suspected Heart Attack",
+    "severity": "Severe",
+    "symptoms": [
+      {
+        "name": "heart attack",
+        "description": "A medical emergency where blood flow to part of the heart muscle is suddenly blocked, causing damage to the heart tissue.",
+        "medical_background": "A heart attack (myocardial infarction) occurs when a coronary artery becomes blocked, usually by a blood clot forming on a ruptured cholesterol plaque.",
+        "common_causes": [
+          "Coronary artery disease",
+          "Blood clot formation",
+          "Severe narrowing of heart arteries",
+          "Uncontrolled high blood pressure",
+          "Diabetes and high cholesterol"
+        ],
+        "associated_risks": [
+          "Permanent heart muscle damage",
+          "Cardiac arrest",
+          "Heart failure",
+          "Life-threatening arrhythmias"
+        ],
+        "when_serious": "Always considered a medical emergency requiring immediate hospital care."
+      },
+      {
+        "name": "left arm pain",
+        "description": "Pain or discomfort radiating from the chest to the left arm.",
+        "medical_background": "Referred pain from the heart occurs because heart nerves share pathways with arm and shoulder nerves.",
+        "common_causes": [
+          "Cardiac ischemia",
+          "Angina",
+          "Myocardial infarction"
+        ],
+        "associated_risks": [
+          "Delayed recognition of heart attack",
+          "Worsening cardiac damage"
+        ],
+        "when_serious": "If associated with chest pressure, sweating, shortness of breath, or nausea."
+      },
+      {
+        "name": "jaw pain",
+        "description": "Discomfort or aching sensation in the lower jaw that may occur during cardiac events.",
+        "medical_background": "Jaw pain can occur due to referred pain from the heart during reduced blood supply (ischemia).",
+        "common_causes": [
+          "Heart attack",
+          "Severe angina",
+          "Cardiac ischemia"
+        ],
+        "associated_risks": [
+          "Misdiagnosis as dental problem",
+          "Delayed emergency treatment"
+        ],
+        "when_serious": "If jaw pain occurs along with chest pain, arm pain, sweating, or dizziness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Stop all physical activity immediately",
+        "Sit or lie down in a comfortable position",
+        "Stay calm and avoid exertion"
+      ],
+      "healthy_tips": [
+        "Maintain heart-healthy lifestyle",
+        "Avoid smoking",
+        "Manage blood pressure, cholesterol, and diabetes",
+        "Engage in doctor-approved regular exercise"
+      ],
+      "medication": [],
+      "precautions": [
+        "Do NOT ignore symptoms",
+        "Do not drive yourself to hospital if severe symptoms occur",
+        "Do not delay seeking emergency care"
+      ],
+      "doctor_when": [
+        "Immediate emergency care required"
+      ],
+      "emergency": [
+        "Call emergency services immediately",
+        "Seek urgent hospital care",
+        "If unconscious or not breathing, begin CPR if trained",
+        "Use automated external defibrillator (AED) if available"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Acidity (Heartburn)",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "acidity",
+        "description": "A burning sensation or discomfort in the upper abdomen or chest caused by excess stomach acid.",
+        "medical_background": "Acidity occurs when gastric acid flows back into the esophagus due to relaxation or weakness of the lower esophageal sphincter (LES).",
+        "common_causes": [
+          "Overeating",
+          "Spicy or oily food",
+          "Caffeine consumption",
+          "Stress",
+          "Irregular meal timing"
+        ],
+        "associated_risks": [
+          "Esophageal irritation",
+          "Chronic reflux (GERD)",
+          "Sleep disturbance"
+        ],
+        "when_serious": "If symptoms occur frequently (more than twice per week), worsen at night, or are associated with difficulty swallowing."
+      },
+      {
+        "name": "heartburn",
+        "description": "A burning pain in the chest area, often after eating, that may worsen when lying down.",
+        "medical_background": "Heartburn results from stomach acid irritating the lining of the esophagus.",
+        "common_causes": [
+          "Large meals",
+          "Late-night eating",
+          "Obesity",
+          "Pregnancy",
+          "Smoking"
+        ],
+        "associated_risks": [
+          "Esophagitis",
+          "Chronic GERD",
+          "Barrett\u2019s esophagus (rare, long-term complication)"
+        ],
+        "when_serious": "If chest pain mimics heart attack symptoms or is accompanied by persistent vomiting, weight loss, or black stools."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Drink cold milk or water to dilute acid temporarily",
+        "Eat small, frequent meals",
+        "Avoid lying down immediately after eating",
+        "Elevate head while sleeping if symptoms occur at night"
+      ],
+      "healthy_tips": [
+        "Avoid spicy, oily, and acidic foods",
+        "Maintain healthy body weight",
+        "Limit caffeine and carbonated drinks",
+        "Quit smoking"
+      ],
+      "medication": [
+        {
+          "name": "Antacid",
+          "use": "Neutralizes stomach acid and relieves heartburn",
+          "avoid_if": [
+            "Chronic kidney disease",
+            "Frequent long-term unsupervised use"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid late-night meals",
+        "Avoid tight clothing around abdomen",
+        "Avoid overeating"
+      ],
+      "doctor_when": [
+        "Frequent acidity (more than twice per week)",
+        "Difficulty swallowing",
+        "Unexplained weight loss",
+        "Chest pain with sweating or breathlessness"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Constipation",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "constipation",
+        "description": "Infrequent bowel movements or difficulty passing stool, often associated with hard or dry stools.",
+        "medical_background": "Constipation occurs when stool moves too slowly through the colon, allowing excessive water absorption and resulting in hard, dry stool.",
+        "common_causes": [
+          "Low fiber diet",
+          "Dehydration",
+          "Sedentary lifestyle",
+          "Ignoring urge to pass stool",
+          "Medication side effects",
+          "Hormonal imbalance"
+        ],
+        "associated_risks": [
+          "Hemorrhoids",
+          "Anal fissures",
+          "Abdominal discomfort",
+          "Bloating"
+        ],
+        "when_serious": "If constipation persists more than one week, is accompanied by severe abdominal pain, blood in stool, unexplained weight loss, or vomiting."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Increase dietary fiber intake (fruits, vegetables, whole grains)",
+        "Drink warm water, especially in the morning",
+        "Establish regular bathroom routine",
+        "Avoid straining excessively"
+      ],
+      "healthy_tips": [
+        "Exercise daily to stimulate bowel movement",
+        "Stay well hydrated (8\u201310 glasses of water daily)",
+        "Respond promptly to the urge to pass stool"
+      ],
+      "medication": [
+        {
+          "name": "Fiber supplement",
+          "use": "Adds bulk to stool and improves bowel movement",
+          "avoid_if": [
+            "Intestinal blockage",
+            "Severe abdominal pain without diagnosis"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid junk food and processed foods",
+        "Avoid excessive laxative use",
+        "Avoid long periods of inactivity"
+      ],
+      "doctor_when": [
+        "Constipation lasts more than 5\u20137 days",
+        "Blood in stool",
+        "Severe abdominal pain",
+        "Unexplained weight loss"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "condition": "Sore Throat",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "sore throat",
+        "description": "Pain, scratchiness, or irritation in the throat that often worsens when swallowing.",
+        "medical_background": "A sore throat occurs due to inflammation of the pharynx (pharyngitis), commonly caused by viral infections but sometimes bacterial infections.",
+        "common_causes": [
+          "Viral infection (common cold, flu)",
+          "Bacterial infection (Streptococcus)",
+          "Allergic reaction",
+          "Dry air",
+          "Voice strain"
+        ],
+        "associated_risks": [
+          "Difficulty swallowing",
+          "Temporary voice changes",
+          "Spread of infection"
+        ],
+        "when_serious": "If accompanied by high fever, difficulty breathing, white patches in throat, severe pain, or symptoms lasting more than 5\u20137 days."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Warm salt water gargle to reduce inflammation",
+        "Drink warm fluids like herbal tea or soup",
+        "Rest your voice",
+        "Use humidifier if air is dry"
+      ],
+      "healthy_tips": [
+        "Stay hydrated",
+        "Avoid smoking and secondhand smoke",
+        "Maintain good hand hygiene"
+      ],
+      "medication": [
+        {
+          "name": "Lozenges",
+          "use": "Soothes throat irritation and reduces discomfort",
+          "avoid_if": [
+            "Allergy to ingredients",
+            "Young children without supervision"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold drinks",
+        "Avoid shouting or excessive talking",
+        "Avoid irritants such as smoke or pollution"
+      ],
+      "doctor_when": [
+        "Pain worsens",
+        "High fever develops",
+        "Difficulty swallowing or breathing",
+        "Symptoms persist more than one week"
+      ]
+    }
+  },
+  {
+    "category": "General",
+    "condition": "Body Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "body pain",
+        "description": "Generalized aching or discomfort affecting multiple muscles or joints throughout the body.",
+        "medical_background": "Body pain may result from inflammation, muscle strain, viral infection, or immune system activation that affects musculoskeletal tissues.",
+        "common_causes": [
+          "Viral infections (flu, common cold)",
+          "Physical overexertion",
+          "Dehydration",
+          "Stress",
+          "Poor sleep"
+        ],
+        "associated_risks": [
+          "Fatigue",
+          "Reduced physical activity",
+          "Muscle stiffness",
+          "Sleep disturbance"
+        ],
+        "when_serious": "If body pain is severe, persistent for more than one week, associated with high fever, joint swelling, unexplained weight loss, or weakness."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Take adequate rest",
+        "Warm bath to relax muscles",
+        "Apply warm compress to painful areas",
+        "Maintain gentle movement to prevent stiffness"
+      ],
+      "healthy_tips": [
+        "Stretch daily",
+        "Stay hydrated",
+        "Maintain balanced nutrition",
+        "Ensure adequate sleep"
+      ],
+      "medication": [
+        {
+          "name": "Paracetamol",
+          "use": "Relieves mild to moderate body pain",
+          "avoid_if": [
+            "Liver disease",
+            "Exceeding recommended dosage"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid overexertion",
+        "Avoid heavy lifting during recovery",
+        "Avoid prolonged inactivity"
+      ],
+      "doctor_when": [
+        "Pain persists more than 7 days",
+        "High fever accompanies pain",
+        "Joint swelling develops",
+        "Severe weakness occurs"
+      ]
+    }
+  },
+  {
+    "category": "ENT",
+    "condition": "Nasal Congestion",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "nose block",
+        "description": "A sensation of reduced airflow through one or both nostrils due to swelling or mucus accumulation.",
+        "medical_background": "Nasal congestion occurs when blood vessels inside the nasal lining become inflamed and swollen, often due to infection or allergic reaction.",
+        "common_causes": [
+          "Common cold (viral infection)",
+          "Allergic rhinitis",
+          "Sinus infection",
+          "Exposure to dust or pollution",
+          "Dry air"
+        ],
+        "associated_risks": [
+          "Mouth breathing",
+          "Sleep disturbance",
+          "Sinus pressure",
+          "Reduced sense of smell"
+        ],
+        "when_serious": "If congestion persists more than 10 days, is accompanied by high fever, severe facial pain, thick green discharge, or difficulty breathing."
+      },
+      {
+        "name": "blocked nose",
+        "description": "Obstruction of nasal airflow caused by mucus buildup or swelling of nasal tissues.",
+        "medical_background": "Inflammation of nasal mucosa leads to increased mucus production and narrowing of nasal passages.",
+        "common_causes": [
+          "Upper respiratory infection",
+          "Seasonal allergies",
+          "Deviated nasal septum",
+          "Environmental irritants"
+        ],
+        "associated_risks": [
+          "Sinusitis",
+          "Headache",
+          "Ear pressure"
+        ],
+        "when_serious": "If blockage affects breathing significantly or causes persistent sinus pain."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Steam inhalation to loosen mucus",
+        "Use warm compress over sinuses",
+        "Stay well hydrated",
+        "Use humidifier in dry environments"
+      ],
+      "healthy_tips": [
+        "Avoid dust and allergens",
+        "Maintain clean indoor air",
+        "Practice regular nasal hygiene"
+      ],
+      "medication": [
+        {
+          "name": "Saline spray",
+          "use": "Moisturizes nasal passages and helps clear mucus",
+          "avoid_if": [
+            "Severe nasal bleeding",
+            "Known allergy to ingredients"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold air exposure",
+        "Avoid overuse of decongestant sprays",
+        "Avoid smoking or secondhand smoke"
+      ],
+      "doctor_when": [
+        "Block lasts more than 5\u20137 days",
+        "Severe facial pain develops",
+        "High fever occurs",
+        "Breathing difficulty worsens"
+      ]
+    }
+  },
+  {
+    "category": "Skin",
+    "condition": "Dry Skin",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "dry skin",
+        "description": "A condition where the skin lacks adequate moisture, leading to roughness, flaking, tightness, or mild itching.",
+        "medical_background": "Dry skin (xerosis) occurs when the outer layer of the skin loses moisture and natural oils, weakening the protective barrier function.",
+        "common_causes": [
+          "Cold or dry weather",
+          "Hot showers",
+          "Harsh soaps",
+          "Dehydration",
+          "Aging"
+        ],
+        "associated_risks": [
+          "Skin cracking",
+          "Itching",
+          "Secondary infection if skin barrier breaks"
+        ],
+        "when_serious": "If skin becomes severely cracked, bleeds, shows signs of infection (redness, swelling, pus), or is associated with widespread rash."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply fragrance-free moisturizer immediately after bathing",
+        "Use mild, non-soap cleansers",
+        "Pat skin dry gently instead of rubbing",
+        "Use a humidifier in dry environments"
+      ],
+      "healthy_tips": [
+        "Drink adequate water daily",
+        "Consume healthy fats (omega-3)",
+        "Avoid long exposure to dry air"
+      ],
+      "medication": [
+        {
+          "name": "Moisturizing cream",
+          "use": "Restores skin hydration and strengthens skin barrier",
+          "avoid_if": [
+            "Allergic reaction to ingredients",
+            "Open infected wounds without medical advice"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid hot showers",
+        "Avoid harsh chemical skincare products",
+        "Avoid excessive scrubbing"
+      ],
+      "doctor_when": [
+        "Cracking or bleeding skin",
+        "Persistent itching",
+        "Signs of infection develop",
+        "Dryness does not improve with moisturizers"
+      ]
+    }
+  },
+  {
+    "category": "Eye Health",
+    "symptoms": [
+      "blurred vision"
+    ],
+    "condition": "Blurred Vision",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Rest eyes"
+      ],
+      "healthy_tips": [
+        "Limit screen time"
+      ],
+      "medication": [
+        {
+          "name": "Lubricating eye drops",
+          "use": "Relieves dryness",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid eye strain"
+      ],
+      "doctor_when": [
+        "Vision worsens"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "condition": "Insomnia",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "sleep problem",
+        "description": "Difficulty falling asleep, staying asleep, or waking up too early and not being able to return to sleep.",
+        "medical_background": "Sleep problems occur when the body\u2019s circadian rhythm or sleep-wake cycle is disrupted due to stress, lifestyle habits, hormonal imbalance, or psychological conditions.",
+        "common_causes": [
+          "Stress and anxiety",
+          "Irregular sleep schedule",
+          "Excessive screen exposure",
+          "Caffeine consumption",
+          "Depression"
+        ],
+        "associated_risks": [
+          "Daytime fatigue",
+          "Reduced concentration",
+          "Mood changes",
+          "Weakened immune response"
+        ],
+        "when_serious": "If sleep disturbance lasts more than 2 weeks, significantly affects daily functioning, or is accompanied by severe anxiety or depression."
+      },
+      {
+        "name": "insomnia",
+        "description": "A sleep disorder characterized by persistent difficulty initiating or maintaining sleep.",
+        "medical_background": "Insomnia may be acute (short-term) or chronic (lasting more than 3 months) and is often linked to psychological stress, medical conditions, or lifestyle habits.",
+        "common_causes": [
+          "Chronic stress",
+          "Shift work",
+          "Medical illness",
+          "Hormonal changes",
+          "Substance use"
+        ],
+        "associated_risks": [
+          "Memory impairment",
+          "Increased blood pressure",
+          "Increased risk of depression",
+          "Accidents due to fatigue"
+        ],
+        "when_serious": "If insomnia leads to severe daytime impairment, hallucinations from sleep deprivation, or worsens underlying mental health conditions."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Maintain a consistent sleep routine",
+        "Create a dark and quiet sleeping environment",
+        "Practice relaxation techniques before bed",
+        "Avoid naps late in the day"
+      ],
+      "healthy_tips": [
+        "Avoid screens at least 1 hour before bedtime",
+        "Engage in regular physical activity",
+        "Limit heavy meals before sleep",
+        "Expose yourself to natural daylight during the day"
+      ],
+      "medication": [
+        {
+          "name": "Herbal sleep aid",
+          "use": "May support mild sleep disturbances",
+          "avoid_if": [
+            "Severe insomnia without medical advice",
+            "Combination with sedative medications"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid caffeine at night",
+        "Avoid alcohol as sleep substitute",
+        "Avoid irregular bedtime patterns"
+      ],
+      "doctor_when": [
+        "Sleep issues persist more than 2 weeks",
+        "Severe daytime fatigue occurs",
+        "Mood changes worsen",
+        "Symptoms of depression develop"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Joint Pain",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "joint pain",
+        "description": "Discomfort, stiffness, or soreness affecting one or more joints, such as knees, hips, shoulders, or fingers.",
+        "medical_background": "Joint pain (arthralgia) occurs due to inflammation, cartilage degeneration, injury, autoimmune activity, or infection affecting the joint structures.",
+        "common_causes": [
+          "Osteoarthritis",
+          "Rheumatoid arthritis",
+          "Muscle or ligament strain",
+          "Injury or trauma",
+          "Gout",
+          "Viral infection"
+        ],
+        "associated_risks": [
+          "Reduced mobility",
+          "Joint stiffness",
+          "Chronic inflammation",
+          "Permanent joint damage (in untreated inflammatory conditions)"
+        ],
+        "when_serious": "If joint pain is severe, persistent, accompanied by swelling, redness, warmth, high fever, or sudden inability to move the joint."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply warm compress to relax stiff joints",
+        "Gentle stretching and range-of-motion exercises",
+        "Rest the affected joint during flare-ups",
+        "Use supportive braces if needed"
+      ],
+      "healthy_tips": [
+        "Maintain healthy body weight to reduce joint stress",
+        "Engage in low-impact exercises (walking, swimming)",
+        "Consume anti-inflammatory foods (omega-3 rich diet)"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Reduces mild to moderate joint discomfort",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney disease",
+            "Long-term unsupervised use"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid overuse of affected joint",
+        "Avoid high-impact activities during pain",
+        "Avoid self-medicating long term without advice"
+      ],
+      "doctor_when": [
+        "Joint swelling",
+        "Severe or persistent pain",
+        "Joint redness and warmth",
+        "Difficulty moving the joint"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Gas & Bloating",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "gas",
+        "description": "Excess air in the digestive tract that may cause abdominal discomfort, belching, or passing gas.",
+        "medical_background": "Gas forms in the digestive system due to swallowed air or breakdown of certain foods by gut bacteria during digestion.",
+        "common_causes": [
+          "Eating too quickly",
+          "Carbonated beverages",
+          "High-fiber foods",
+          "Lactose intolerance",
+          "Swallowing air while talking or chewing gum"
+        ],
+        "associated_risks": [
+          "Abdominal discomfort",
+          "Cramping",
+          "Embarrassment or social discomfort"
+        ],
+        "when_serious": "If gas is accompanied by severe abdominal pain, vomiting, fever, or inability to pass stool."
+      },
+      {
+        "name": "bloating",
+        "description": "A feeling of fullness, tightness, or swelling in the abdomen, sometimes visibly distended.",
+        "medical_background": "Bloating occurs due to excess gas accumulation, slowed digestion, fluid retention, or gastrointestinal sensitivity.",
+        "common_causes": [
+          "Overeating",
+          "Irritable bowel syndrome (IBS)",
+          "Constipation",
+          "Hormonal changes",
+          "Food intolerance"
+        ],
+        "associated_risks": [
+          "Abdominal pressure",
+          "Reduced appetite",
+          "Digestive discomfort"
+        ],
+        "when_serious": "If bloating is persistent, progressive, associated with unexplained weight loss, blood in stool, or severe pain."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Walk for 10\u201315 minutes to stimulate digestion",
+        "Drink warm water or herbal tea",
+        "Gently massage abdomen clockwise",
+        "Avoid lying down immediately after meals"
+      ],
+      "healthy_tips": [
+        "Eat slowly and chew food thoroughly",
+        "Avoid overeating",
+        "Identify and limit trigger foods",
+        "Maintain regular bowel habits"
+      ],
+      "medication": [
+        {
+          "name": "Antiflatulent",
+          "use": "Breaks down gas bubbles and relieves bloating",
+          "avoid_if": [
+            "Severe unexplained abdominal pain without medical evaluation"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid carbonated drinks",
+        "Avoid chewing gum excessively",
+        "Avoid high-fat heavy meals",
+        "Avoid skipping meals"
+      ],
+      "doctor_when": [
+        "Persistent bloating",
+        "Severe abdominal pain",
+        "Unexplained weight loss",
+        "Blood in stool",
+        "Vomiting or fever"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Indigestion (Dyspepsia)",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "indigestion",
+        "description": "A feeling of discomfort, fullness, or burning in the upper abdomen, often occurring after meals.",
+        "medical_background": "Indigestion, also known as dyspepsia, occurs when the digestive process is slowed or when stomach acid irritates the lining of the stomach or upper intestine.",
+        "common_causes": [
+          "Overeating",
+          "Spicy or fatty foods",
+          "Acid reflux",
+          "Stress",
+          "Irregular eating habits",
+          "Gastritis"
+        ],
+        "associated_risks": [
+          "Acid reflux (GERD)",
+          "Stomach irritation",
+          "Sleep disturbance",
+          "Loss of appetite"
+        ],
+        "when_serious": "If indigestion persists more than 1\u20132 weeks, is associated with weight loss, vomiting blood, black stools, or severe abdominal pain."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Eat light, easily digestible food",
+        "Avoid lying down immediately after eating",
+        "Drink warm water",
+        "Eat smaller, frequent meals"
+      ],
+      "healthy_tips": [
+        "Avoid overeating",
+        "Reduce spicy and oily foods",
+        "Manage stress levels",
+        "Maintain regular meal timings"
+      ],
+      "medication": [
+        {
+          "name": "Digestive enzyme",
+          "use": "Helps break down food and improve digestion",
+          "avoid_if": [
+            "Unexplained severe abdominal pain",
+            "Chronic digestive disorders without medical advice"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid spicy meals",
+        "Avoid excessive caffeine",
+        "Avoid alcohol",
+        "Avoid late-night heavy meals"
+      ],
+      "doctor_when": [
+        "Indigestion persists beyond 1\u20132 weeks",
+        "Unexplained weight loss",
+        "Persistent vomiting",
+        "Severe or worsening abdominal pain"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "condition": "Wheezing",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "wheezing",
+        "description": "A high-pitched whistling sound heard during breathing, usually more noticeable while exhaling.",
+        "medical_background": "Wheezing occurs when air flows through narrowed or inflamed airways, commonly due to bronchial constriction or mucus buildup.",
+        "common_causes": [
+          "Asthma",
+          "Allergic reaction",
+          "Respiratory infection",
+          "Chronic obstructive pulmonary disease (COPD)",
+          "Exposure to smoke or pollutants"
+        ],
+        "associated_risks": [
+          "Shortness of breath",
+          "Chest tightness",
+          "Reduced oxygen levels",
+          "Asthma exacerbation"
+        ],
+        "when_serious": "If wheezing is severe, sudden, associated with difficulty speaking, blue lips, chest retractions, or occurs after allergen exposure."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Sit upright to ease breathing",
+        "Stay calm and take slow, controlled breaths",
+        "Use warm steam inhalation if mild",
+        "Avoid known allergens or irritants"
+      ],
+      "healthy_tips": [
+        "Practice breathing exercises (e.g., pursed-lip breathing)",
+        "Maintain clean indoor air",
+        "Avoid exposure to smoke and dust",
+        "Stay physically active within tolerance"
+      ],
+      "medication": [
+        {
+          "name": "Bronchodilator (OTC)",
+          "use": "Relaxes airway muscles and improves airflow",
+          "avoid_if": [
+            "Certain heart conditions",
+            "Uncontrolled hypertension",
+            "Without medical supervision for chronic symptoms"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid smoke exposure",
+        "Avoid strenuous activity during active wheezing",
+        "Do not delay medical care if symptoms worsen"
+      ],
+      "doctor_when": [
+        "Breathing worsens",
+        "Wheezing persists more than a few days",
+        "Frequent recurrent episodes occur",
+        "Associated chest pain or severe cough develops"
+      ],
+      "emergency": [
+        "Seek immediate medical care if severe breathing difficulty occurs",
+        "Call emergency services if lips turn blue or patient cannot speak full sentences"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "condition": "Chest Congestion",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "chest congestion",
+        "description": "A feeling of fullness, tightness, or mucus buildup in the chest that may cause coughing or difficulty breathing.",
+        "medical_background": "Chest congestion occurs when excess mucus accumulates in the airways due to infection, inflammation, or allergic reaction.",
+        "common_causes": [
+          "Common cold",
+          "Bronchitis",
+          "Asthma",
+          "Allergic reaction",
+          "Respiratory infections"
+        ],
+        "associated_risks": [
+          "Persistent cough",
+          "Shortness of breath",
+          "Wheezing",
+          "Lower respiratory infection"
+        ],
+        "when_serious": "If congestion is accompanied by high fever, chest pain, severe breathing difficulty, coughing up blood, or lasts more than 10 days."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Steam inhalation to loosen mucus",
+        "Stay hydrated to thin secretions",
+        "Use warm compress on chest",
+        "Rest adequately"
+      ],
+      "healthy_tips": [
+        "Drink warm fluids such as herbal tea or soup",
+        "Avoid exposure to cold air",
+        "Maintain good indoor air quality"
+      ],
+      "medication": [
+        {
+          "name": "Expectorant",
+          "use": "Helps loosen and expel mucus from airways",
+          "avoid_if": [
+            "Chronic lung disease without medical advice",
+            "Severe cough with unexplained cause"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold air exposure",
+        "Avoid smoking and secondhand smoke",
+        "Avoid suppressing productive cough unnecessarily"
+      ],
+      "doctor_when": [
+        "Congestion persists more than 7\u201310 days",
+        "Breathing difficulty worsens",
+        "High fever develops",
+        "Chest pain occurs"
+      ],
+      "emergency": [
+        "Seek immediate medical attention if severe breathing difficulty occurs",
+        "Call emergency services if lips turn blue or patient cannot breathe properly"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Shoulder Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "shoulder pain",
+        "description": "Discomfort, aching, or sharp pain in the shoulder joint or surrounding muscles.",
+        "medical_background": "Shoulder pain commonly arises from strain or inflammation of the rotator cuff muscles, tendons, ligaments, or joint capsule.",
+        "common_causes": [
+          "Muscle strain",
+          "Poor posture",
+          "Overuse injury",
+          "Rotator cuff inflammation",
+          "Frozen shoulder (adhesive capsulitis)"
+        ],
+        "associated_risks": [
+          "Reduced range of motion",
+          "Muscle stiffness",
+          "Chronic shoulder dysfunction"
+        ],
+        "when_serious": "If pain follows injury, is severe, associated with swelling, numbness, chest pain, or inability to move the shoulder."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Apply warm compress to relax muscles",
+        "Perform gentle shoulder mobility exercises",
+        "Rest the affected shoulder during flare-ups",
+        "Use proper ergonomic support"
+      ],
+      "healthy_tips": [
+        "Maintain good posture",
+        "Strengthen shoulder and back muscles",
+        "Avoid prolonged overhead activity"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Relieves mild to moderate shoulder pain",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney disease",
+            "Long-term unsupervised use"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid lifting heavy objects",
+        "Avoid repetitive overhead movements",
+        "Avoid sleeping on painful shoulder"
+      ],
+      "doctor_when": [
+        "Pain persists more than 1\u20132 weeks",
+        "Severe weakness develops",
+        "Swelling or redness appears",
+        "Pain radiates to chest or arm"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "condition": "Heel Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "heel pain",
+        "description": "Pain or discomfort felt at the bottom or back of the heel, especially during walking or after prolonged standing.",
+        "medical_background": "Heel pain is often caused by inflammation of the plantar fascia, a thick band of tissue connecting the heel bone to the toes (plantar fasciitis).",
+        "common_causes": [
+          "Plantar fasciitis",
+          "Prolonged standing",
+          "Improper footwear",
+          "Heel spur",
+          "Excess body weight"
+        ],
+        "associated_risks": [
+          "Difficulty walking",
+          "Altered gait pattern",
+          "Chronic foot pain"
+        ],
+        "when_serious": "If heel pain is severe, sudden, associated with swelling, redness, numbness, or follows injury."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Rest feet and reduce weight-bearing activity",
+        "Apply cold compress to reduce inflammation",
+        "Perform gentle calf and foot stretching exercises",
+        "Elevate foot if swelling occurs"
+      ],
+      "healthy_tips": [
+        "Wear supportive and cushioned footwear",
+        "Maintain healthy body weight",
+        "Warm up before physical activity"
+      ],
+      "medication": [
+        {
+          "name": "Pain reliever",
+          "use": "Reduces inflammation and relieves heel discomfort",
+          "avoid_if": [
+            "Stomach ulcers",
+            "Kidney disease",
+            "Long-term unsupervised use"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid long standing periods",
+        "Avoid barefoot walking on hard surfaces",
+        "Avoid high-impact activities during pain"
+      ],
+      "doctor_when": [
+        "Pain worsens",
+        "Pain persists more than 2 weeks",
+        "Swelling or redness increases",
+        "Difficulty bearing weight"
+      ]
+    }
+  },
+  {
+    "category": "ENT",
+    "condition": "Throat Pain",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "throat pain",
+        "description": "Discomfort, irritation, or pain felt in the throat, especially while swallowing or speaking.",
+        "medical_background": "Throat pain may result from inflammation of the pharynx (pharyngitis), tonsils (tonsillitis), or irritation of the throat lining due to infection or environmental factors.",
+        "common_causes": [
+          "Viral infection",
+          "Bacterial infection (e.g., streptococcal infection)",
+          "Voice strain",
+          "Dry air",
+          "Allergic irritation"
+        ],
+        "associated_risks": [
+          "Difficulty swallowing",
+          "Temporary voice changes",
+          "Spread of infection",
+          "Dehydration due to reduced fluid intake"
+        ],
+        "when_serious": "If throat pain is severe, associated with high fever, difficulty breathing, inability to swallow, drooling, or persists more than one week."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Salt water gargle to reduce inflammation",
+        "Drink warm fluids to soothe throat",
+        "Rest voice to prevent strain",
+        "Use humidifier in dry environment"
+      ],
+      "healthy_tips": [
+        "Maintain proper hydration",
+        "Practice good hand hygiene",
+        "Avoid exposure to smoke and pollutants"
+      ],
+      "medication": [
+        {
+          "name": "Throat lozenges",
+          "use": "Soothes throat irritation and provides temporary pain relief",
+          "avoid_if": [
+            "Allergy to ingredients",
+            "Young children without supervision"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid cold drinks",
+        "Avoid shouting or prolonged speaking",
+        "Avoid smoking"
+      ],
+      "doctor_when": [
+        "Pain persists more than 5\u20137 days",
+        "High fever develops",
+        "Swallowing becomes difficult",
+        "White patches appear in throat"
+      ]
+    }
+  },
+  {
+    "category": "Skin",
+    "symptoms": [
+      "eczema"
+    ],
+    "condition": "Eczema",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Moisturize skin"
+      ],
+      "healthy_tips": [
+        "Avoid irritants"
+      ],
+      "medication": [
+        {
+          "name": "Moisturizing cream",
+          "use": "Reduces dryness and itching",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid harsh soaps"
+      ],
+      "doctor_when": [
+        "Skin cracks or bleeds"
+      ]
+    }
+  },
+  {
+    "category": "Skin",
+    "condition": "Fungal Skin Infection",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "fungal infection",
+        "description": "A contagious skin infection caused by fungi, often presenting as red, itchy, circular or scaly patches.",
+        "medical_background": "Fungal skin infections are commonly caused by dermatophytes that thrive in warm, moist environments and affect the outer layer of the skin.",
+        "common_causes": [
+          "Excess moisture and sweating",
+          "Tight or non-breathable clothing",
+          "Sharing personal items",
+          "Weakened immune system",
+          "Poor hygiene"
+        ],
+        "associated_risks": [
+          "Spread to other body areas",
+          "Secondary bacterial infection",
+          "Chronic recurrence"
+        ],
+        "when_serious": "If infection spreads rapidly, becomes painful, forms pus, involves scalp or nails, or does not improve after treatment."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Keep affected area clean and dry",
+        "Wash with mild soap and pat dry gently",
+        "Avoid scratching the infected area",
+        "Change clothes regularly"
+      ],
+      "healthy_tips": [
+        "Wear breathable cotton clothing",
+        "Avoid prolonged dampness",
+        "Maintain good personal hygiene",
+        "Dry skin thoroughly after bathing"
+      ],
+      "medication": [
+        {
+          "name": "Antifungal cream",
+          "use": "Eliminates fungal growth and reduces itching",
+          "avoid_if": [
+            "Allergic reaction to ingredients",
+            "Open wounds without medical supervision"
+          ]
+        }
+      ],
+      "precautions": [
+        "Do not share towels, clothing, or personal items",
+        "Avoid tight synthetic clothing",
+        "Avoid using steroid creams without medical advice"
+      ],
+      "doctor_when": [
+        "Infection spreads",
+        "Severe itching or pain develops",
+        "No improvement after 1\u20132 weeks",
+        "Involvement of scalp or nails"
+      ]
+    }
+  },
+  {
+    "category": "General",
+    "symptoms": [
+      "night sweats"
+    ],
+    "condition": "Night Sweats",
+    "severity": "Mild",
+    "guidance": {
+      "home_care": [
+        "Cool room temperature"
+      ],
+      "healthy_tips": [
+        "Stay hydrated"
+      ],
+      "medication": [
+        {
+          "name": "Multivitamins",
+          "use": "Supports general health",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid spicy food at night"
+      ],
+      "doctor_when": [
+        "Sweating persists"
+      ]
+    }
+  },
+  {
+    "category": "General",
+    "symptoms": [
+      "dizziness"
+    ],
+    "condition": "Dizziness",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Sit or lie down"
+      ],
+      "healthy_tips": [
+        "Adequate hydration"
+      ],
+      "medication": [
+        {
+          "name": "Electrolyte solution",
+          "use": "Restores balance",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid sudden movements"
+      ],
+      "doctor_when": [
+        "Frequent dizziness"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "condition": "Panic Attack",
+    "severity": "Severe",
+    "symptoms": [
+      {
+        "name": "panic attack",
+        "description": "A sudden episode of intense fear or discomfort that peaks within minutes and may include physical and emotional symptoms.",
+        "medical_background": "A panic attack occurs due to sudden activation of the body's fight-or-flight response, causing rapid release of adrenaline and increased nervous system activity.",
+        "common_causes": [
+          "Severe stress",
+          "Anxiety disorders",
+          "Traumatic experiences",
+          "Caffeine overuse",
+          "Phobias"
+        ],
+        "associated_risks": [
+          "Rapid heartbeat (palpitations)",
+          "Shortness of breath",
+          "Chest tightness",
+          "Dizziness",
+          "Fear of losing control"
+        ],
+        "when_serious": "If symptoms resemble a heart attack (persistent chest pain, sweating, radiation to arm/jaw), or if attacks become frequent and disabling."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Practice slow deep breathing",
+        "Focus on grounding techniques (identify 5 things you see, 4 you feel, etc.)",
+        "Sit down in a safe and quiet place",
+        "Remind yourself the episode will pass"
+      ],
+      "healthy_tips": [
+        "Practice stress management techniques",
+        "Maintain regular sleep routine",
+        "Limit caffeine and stimulants",
+        "Engage in regular physical activity"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid known triggers",
+        "Avoid excessive caffeine",
+        "Avoid alcohol misuse",
+        "Do not ignore persistent symptoms"
+      ],
+      "doctor_when": [
+        "Repeated panic attacks",
+        "Panic interferes with daily life",
+        "Persistent fear of future attacks",
+        "Depressive symptoms develop"
+      ],
+      "emergency": [
+        "Seek emergency care if chest pain persists or spreads to arm/jaw",
+        "Call emergency services if severe breathing difficulty occurs",
+        "Do not assume chest pain is anxiety without medical evaluation"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "condition": "Depression",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "depression",
+        "description": "A persistent feeling of sadness, hopelessness, or loss of interest in activities that lasts for weeks or longer.",
+        "medical_background": "Depression is a mood disorder involving changes in brain chemistry, including neurotransmitters such as serotonin, dopamine, and norepinephrine, which affect mood, motivation, and emotional regulation.",
+        "common_causes": [
+          "Chronic stress",
+          "Traumatic life events",
+          "Genetic predisposition",
+          "Hormonal imbalance",
+          "Chronic medical illness"
+        ],
+        "associated_risks": [
+          "Sleep disturbances",
+          "Loss of appetite or overeating",
+          "Fatigue",
+          "Difficulty concentrating",
+          "Low self-esteem"
+        ],
+        "when_serious": "If symptoms persist more than 2 weeks, interfere with daily functioning, or include thoughts of self-harm or suicide."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Talk to someone you trust about your feelings",
+        "Engage in small daily activities even if motivation is low",
+        "Practice relaxation or mindfulness techniques",
+        "Spend time outdoors when possible"
+      ],
+      "healthy_tips": [
+        "Maintain a consistent daily routine",
+        "Ensure regular sleep schedule",
+        "Engage in light physical activity",
+        "Maintain balanced nutrition"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid isolation",
+        "Avoid excessive alcohol or substance use",
+        "Avoid ignoring persistent emotional symptoms"
+      ],
+      "doctor_when": [
+        "Low mood persists for weeks",
+        "Loss of interest in most activities",
+        "Severe sleep or appetite changes",
+        "Thoughts of self-harm or suicide"
+      ],
+      "emergency": [
+        "Seek immediate medical help if experiencing suicidal thoughts",
+        "Contact emergency services if in immediate danger",
+        "Reach out to a mental health professional urgently"
+      ]
+    }
+  },
+  {
+    "category": "Cardiac",
+    "symptoms": [
+      "palpitations"
+    ],
+    "condition": "Heart Palpitations",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Rest",
+        "Deep breathing"
+      ],
+      "healthy_tips": [
+        "Limit caffeine"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid stress"
+      ],
+      "doctor_when": [
+        "Frequent palpitations"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "symptoms": [
+      "acid reflux"
+    ],
+    "condition": "Acid Reflux",
+    "severity": "Mild",
+    "guidance": {
+      "home_care": [
+        "Eat small meals",
+        "Avoid lying down after eating"
+      ],
+      "healthy_tips": [
+        "Maintain healthy weight"
+      ],
+      "medication": [
+        {
+          "name": "Antacid",
+          "use": "Reduces stomach acid",
+          "avoid_if": [
+            "Kidney disease"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid spicy food"
+      ],
+      "doctor_when": [
+        "Reflux occurs daily"
+      ]
+    }
+  },
+  {
+    "category": "Digestive",
+    "condition": "Food Poisoning",
+    "severity": "Moderate",
+    "symptoms": [
+      {
+        "name": "food poisoning",
+        "description": "An acute gastrointestinal illness caused by consuming contaminated food or beverages.",
+        "medical_background": "Food poisoning occurs when harmful bacteria, viruses, parasites, or toxins enter the digestive system, leading to inflammation of the stomach and intestines (gastroenteritis).",
+        "common_causes": [
+          "Contaminated or undercooked meat",
+          "Unpasteurized dairy products",
+          "Improperly stored food",
+          "Contaminated water",
+          "Poor food hygiene"
+        ],
+        "associated_risks": [
+          "Severe dehydration",
+          "Electrolyte imbalance",
+          "Weakness",
+          "Spread of infection"
+        ],
+        "when_serious": "If symptoms include high fever, persistent vomiting, blood in stool, severe abdominal pain, signs of dehydration, or last more than 3 days."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Drink ORS solution to prevent dehydration",
+        "Rest the stomach by avoiding solid food temporarily",
+        "Take small sips of clear fluids",
+        "Gradually reintroduce light foods like rice or toast"
+      ],
+      "healthy_tips": [
+        "Eat freshly cooked food",
+        "Wash hands before meals",
+        "Ensure proper food storage",
+        "Avoid raw or undercooked food"
+      ],
+      "medication": [
+        {
+          "name": "ORS",
+          "use": "Prevents dehydration by replacing lost fluids and electrolytes",
+          "avoid_if": [
+            "Severe dehydration requiring IV fluids",
+            "Persistent vomiting preventing oral intake"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid outside or street food during recovery",
+        "Avoid dairy and oily foods temporarily",
+        "Avoid self-medicating with antibiotics without medical advice"
+      ],
+      "doctor_when": [
+        "Severe vomiting or diarrhea",
+        "Blood in stool",
+        "High fever",
+        "Signs of dehydration (dry mouth, dizziness, reduced urination)"
+      ],
+      "emergency": [
+        "Seek immediate medical attention if unable to keep fluids down",
+        "Call emergency services if signs of severe dehydration or confusion occur"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "symptoms": [
+      "asthma symptoms"
+    ],
+    "condition": "Asthma Flare-Up",
+    "severity": "Severe",
+    "guidance": {
+      "home_care": [
+        "Sit upright",
+        "Use prescribed inhaler"
+      ],
+      "healthy_tips": [
+        "Avoid allergens"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid smoke"
+      ],
+      "doctor_when": [
+        "Breathing difficulty worsens"
+      ],
+      "emergency": [
+        "Seek immediate medical care"
+      ]
+    }
+  },
+  {
+    "category": "Respiratory",
+    "symptoms": [
+      "chronic cough"
+    ],
+    "condition": "Chronic Cough",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Warm fluids"
+      ],
+      "healthy_tips": [
+        "Avoid smoking"
+      ],
+      "medication": [
+        {
+          "name": "Cough suppressant",
+          "use": "Controls cough",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid irritants"
+      ],
+      "doctor_when": [
+        "Cough lasts more than 3 weeks"
+      ]
+    }
+  },
+  {
+    "category": "Musculoskeletal",
+    "symptoms": [
+      "hand pain"
+    ],
+    "condition": "Hand Pain",
+    "severity": "Mild",
+    "guidance": {
+      "home_care": [
+        "Rest hand",
+        "Warm compress"
+      ],
+      "healthy_tips": [
+        "Take breaks from repetitive work"
+      ],
+      "medication": [
+        {
+          "name": "Paracetamol",
+          "use": "Relieves pain",
+          "avoid_if": [
+            "Liver disease"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid overuse"
+      ],
+      "doctor_when": [
+        "Pain persists"
+      ]
+    }
+  },
+  {
+    "category": "ENT",
+    "symptoms": [
+      "sinus pain"
+    ],
+    "condition": "Sinusitis",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Steam inhalation"
+      ],
+      "healthy_tips": [
+        "Avoid cold air"
+      ],
+      "medication": [
+        {
+          "name": "Decongestant",
+          "use": "Relieves sinus pressure",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid dust"
+      ],
+      "doctor_when": [
+        "Sinus pain persists"
+      ]
+    }
+  },
+  {
+    "category": "Skin",
+    "condition": "Acne",
+    "severity": "Mild",
+    "symptoms": [
+      {
+        "name": "acne",
+        "description": "A skin condition characterized by pimples, blackheads, whiteheads, or inflamed lesions, commonly affecting the face, chest, and back.",
+        "medical_background": "Acne occurs when hair follicles become clogged with oil (sebum), dead skin cells, and bacteria (Cutibacterium acnes), leading to inflammation.",
+        "common_causes": [
+          "Hormonal changes (puberty, menstrual cycle)",
+          "Excess sebum production",
+          "Genetic predisposition",
+          "Stress",
+          "Use of oily skincare products"
+        ],
+        "associated_risks": [
+          "Skin scarring",
+          "Post-inflammatory pigmentation",
+          "Reduced self-confidence",
+          "Chronic skin inflammation"
+        ],
+        "when_serious": "If acne becomes painful, forms deep cysts or nodules, spreads widely, or causes noticeable scarring."
+      }
+    ],
+    "guidance": {
+      "home_care": [
+        "Clean face twice daily with mild cleanser",
+        "Avoid touching or picking at pimples",
+        "Use non-comedogenic skincare products",
+        "Keep hair and pillowcases clean"
+      ],
+      "healthy_tips": [
+        "Avoid excessive oily and processed foods",
+        "Maintain balanced diet",
+        "Stay hydrated",
+        "Manage stress levels"
+      ],
+      "medication": [
+        {
+          "name": "Anti-acne gel",
+          "use": "Reduces inflammation and bacterial growth",
+          "avoid_if": [
+            "Sensitive or irritated skin without patch testing",
+            "Allergic reaction to ingredients"
+          ]
+        }
+      ],
+      "precautions": [
+        "Avoid squeezing pimples",
+        "Avoid harsh scrubbing",
+        "Avoid overuse of strong topical products"
+      ],
+      "doctor_when": [
+        "Severe acne",
+        "Painful cystic acne",
+        "Acne causing scarring",
+        "No improvement after several weeks"
+      ]
+    }
+  },
+  {
+    "category": "Skin",
+    "symptoms": [
+      "sunburn"
+    ],
+    "condition": "Sunburn",
+    "severity": "Mild",
+    "guidance": {
+      "home_care": [
+        "Cool compress"
+      ],
+      "healthy_tips": [
+        "Use sunscreen"
+      ],
+      "medication": [
+        {
+          "name": "Aloe vera gel",
+          "use": "Soothes skin",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Avoid sun exposure"
+      ],
+      "doctor_when": [
+        "Blistering occurs"
+      ]
+    }
+  },
+  {
+    "category": "General",
+    "symptoms": [
+      "weight loss"
+    ],
+    "condition": "Unintentional Weight Loss",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Balanced meals"
+      ],
+      "healthy_tips": [
+        "Regular health checkups"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid skipping meals"
+      ],
+      "doctor_when": [
+        "Rapid weight loss"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "symptoms": [
+      "mood swings"
+    ],
+    "condition": "Mood Swings",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Relaxation techniques"
+      ],
+      "healthy_tips": [
+        "Maintain routine"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid stress triggers"
+      ],
+      "doctor_when": [
+        "Mood swings persist"
+      ]
+    }
+  },
+  {
+    "category": "Mental Health",
+    "symptoms": [
+      "lack of concentration"
+    ],
+    "condition": "Poor Concentration",
+    "severity": "Mild",
+    "guidance": {
+      "home_care": [
+        "Take breaks"
+      ],
+      "healthy_tips": [
+        "Adequate sleep"
+      ],
+      "medication": [],
+      "precautions": [
+        "Avoid multitasking"
+      ],
+      "doctor_when": [
+        "Concentration worsens"
+      ]
+    }
+  },
+  {
+    "category": "Neurological",
+    "symptoms": [
+      "memory loss"
+    ],
+    "condition": "Memory Issues",
+    "severity": "Moderate",
+    "guidance": {
+      "home_care": [
+        "Mental exercises"
+      ],
+      "healthy_tips": [
+        "Adequate sleep"
+      ],
+      "medication": [
+        {
+          "name": "Multivitamins",
+          "use": "Supports brain health",
+          "avoid_if": []
+        }
+      ],
+      "precautions": [
+        "Reduce stress"
+      ],
+      "doctor_when": [
+        "Memory loss worsens"
+      ]
+    }
+  },
+
+{
+  "category": "General",
+  "condition": "Fever",
+  "severity": "Moderate",
+  "symptoms": [
+    {
+      "name": "fever",
+      "description": "An elevation in body temperature above the normal range, typically above 100.4°F (38°C).",
+      "medical_background": "Fever occurs when the body's hypothalamus raises the internal temperature set point in response to infection, inflammation, or other medical conditions.",
+      "common_causes": [
+        "Viral infections (common cold, flu)",
+        "Bacterial infections",
+        "Inflammatory conditions",
+        "Dehydration",
+        "Heat exhaustion"
+      ],
+      "associated_risks": [
+        "Dehydration",
+        "Weakness",
+        "Headache",
+        "Muscle aches"
+      ],
+      "when_serious": "If fever persists more than 3 days, exceeds 103°F (39.4°C), or is accompanied by severe headache, stiff neck, confusion, or breathing difficulty."
+    },
+    {
+      "name": "high fever",
+      "description": "A significantly elevated body temperature, typically above 102–103°F (39–39.5°C).",
+      "medical_background": "High fever indicates a stronger immune response and may suggest a more severe infection or inflammatory process.",
+      "common_causes": [
+        "Severe viral or bacterial infection",
+        "Pneumonia",
+        "Urinary tract infection",
+        "Typhoid",
+        "Heat stroke"
+      ],
+      "associated_risks": [
+        "Seizures (especially in children)",
+        "Severe dehydration",
+        "Delirium",
+        "Organ stress"
+      ],
+      "when_serious": "If high fever is accompanied by seizures, persistent vomiting, chest pain, rash, confusion, or lasts more than 72 hours."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Stay hydrated with water or oral fluids",
+      "Take adequate rest",
+      "Use light clothing and keep room cool",
+      "Use lukewarm sponging if temperature is high"
+    ],
+    "healthy_tips": [
+      "Monitor body temperature regularly",
+      "Maintain proper hygiene",
+      "Eat light and nutritious food",
+      "Avoid strenuous physical activity"
+    ],
+    "medication": [
+      {
+        "name": "Paracetamol",
+        "use": "Reduces fever and relieves body discomfort",
+        "avoid_if": [
+          "Severe liver disease",
+          "Overdose risk"
+        ]
+      }
+    ],
+    "precautions": [
+      "Avoid overdosing fever medication",
+      "Avoid self-medicating with antibiotics",
+      "Avoid dehydration"
+    ],
+    "doctor_when": [
+      "Fever lasts more than 3 days",
+      "Temperature exceeds 103°F (39.4°C)",
+      "Severe headache or stiff neck develops",
+      "Persistent vomiting",
+      "Breathing difficulty"
+    ],
+    "emergency": [
+      "Seek immediate medical attention if seizures occur",
+      "Call emergency services if confusion or unconsciousness develops"
+    ]
+  }
+},
+{
+  "category": "Infectious Diseases",
+  "condition": "Viral Fever",
+  "severity": "Moderate",
+  "symptoms": [
+    {
+      "name": "viral fever",
+      "description": "Fever caused by viral infection, often accompanied by body aches, fatigue, and mild respiratory symptoms.",
+      "medical_background": "Viral fever occurs when the immune system responds to viral invasion by raising body temperature to inhibit viral replication.",
+      "common_causes": [
+        "Common viral infections",
+        "Seasonal viruses",
+        "Respiratory viruses"
+      ],
+      "associated_risks": [
+        "Dehydration",
+        "Weakness",
+        "Secondary bacterial infection"
+      ],
+      "when_serious": "If fever persists beyond 4–5 days or symptoms worsen significantly."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Adequate rest",
+      "Stay hydrated",
+      "Light diet",
+      "Monitor temperature"
+    ],
+    "healthy_tips": [
+      "Avoid close contact with others",
+      "Maintain hygiene",
+      "Wash hands frequently"
+    ],
+    "medication": [
+      {
+        "name": "Paracetamol",
+        "use": "Reduces fever and body pain",
+        "avoid_if": ["Liver disease"]
+      }
+    ],
+    "precautions": [
+      "Avoid unnecessary antibiotics",
+      "Avoid dehydration"
+    ],
+    "doctor_when": [
+      "Fever lasts more than 5 days",
+      "Severe weakness",
+      "Persistent vomiting"
+    ]
+  }
+},
+{
+  "category": "Infectious Diseases",
+  "condition": "Dengue",
+  "severity": "Severe",
+  "symptoms": [
+    {
+      "name": "dengue",
+      "description": "Mosquito-borne viral infection causing high fever, severe headache, joint pain, and rash.",
+      "medical_background": "Dengue is caused by the dengue virus transmitted by Aedes mosquitoes, leading to platelet reduction and potential bleeding complications.",
+      "common_causes": [
+        "Mosquito bite",
+        "Tropical climate exposure"
+      ],
+      "associated_risks": [
+        "Low platelet count",
+        "Internal bleeding",
+        "Shock"
+      ],
+      "when_serious": "If bleeding, abdominal pain, persistent vomiting, or platelet count drops significantly."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Hydration",
+      "Rest",
+      "Monitor platelet count"
+    ],
+    "healthy_tips": [
+      "Use mosquito protection",
+      "Remove stagnant water"
+    ],
+    "medication": [
+      {
+        "name": "Paracetamol",
+        "use": "Reduces fever",
+        "avoid_if": ["Avoid NSAIDs like ibuprofen"]
+      }
+    ],
+    "precautions": [
+      "Avoid blood-thinning medications",
+      "Monitor warning signs"
+    ],
+    "doctor_when": [
+      "Bleeding gums",
+      "Severe abdominal pain",
+      "Platelet drop"
+    ],
+    "emergency": [
+      "Seek immediate hospital care if bleeding or shock symptoms occur"
+    ]
+  }
+},
+{
+  "category": "Infectious Diseases",
+  "condition": "Malaria",
+  "severity": "Severe",
+  "symptoms": [
+    {
+      "name": "malaria",
+      "description": "Parasitic infection transmitted by Anopheles mosquitoes causing cyclic fever and chills.",
+      "medical_background": "Malaria is caused by Plasmodium parasites infecting red blood cells.",
+      "common_causes": [
+        "Mosquito bite in endemic area"
+      ],
+      "associated_risks": [
+        "Anemia",
+        "Organ failure",
+        "Severe dehydration"
+      ],
+      "when_serious": "If confusion, seizures, or severe anemia develops."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Immediate medical testing",
+      "Complete prescribed treatment"
+    ],
+    "healthy_tips": [
+      "Use mosquito nets",
+      "Prevent mosquito exposure"
+    ],
+    "medication": [],
+    "precautions": [
+      "Do not delay testing",
+      "Avoid incomplete treatment"
+    ],
+    "doctor_when": [
+      "High recurring fever",
+      "Chills and sweating cycles"
+    ]
+  }
+},
+{
+  "category": "Infectious Diseases",
+  "condition": "Typhoid",
+  "severity": "Severe",
+  "symptoms": [
+    {
+      "name": "typhoid",
+      "description": "Bacterial infection caused by Salmonella typhi leading to prolonged high fever and abdominal pain.",
+      "medical_background": "Spread through contaminated food or water.",
+      "common_causes": [
+        "Unsafe drinking water",
+        "Poor sanitation"
+      ],
+      "associated_risks": [
+        "Intestinal perforation",
+        "Sepsis"
+      ],
+      "when_serious": "If severe abdominal pain or persistent vomiting occurs."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Complete antibiotic course",
+      "Rest",
+      "Hydration"
+    ],
+    "healthy_tips": [
+      "Drink boiled water",
+      "Avoid street food"
+    ],
+    "medication": [],
+    "precautions": [
+      "Maintain hygiene",
+      "Avoid raw foods"
+    ],
+    "doctor_when": [
+      "Persistent fever beyond 5 days",
+      "Severe abdominal pain"
+    ]
+  }
+},
+{
+  "category": "Respiratory",
+  "condition": "Influenza (Flu)",
+  "severity": "Moderate",
+  "symptoms": [
+    {
+      "name": "flu",
+      "description": "Contagious respiratory illness causing fever, cough, sore throat, and body aches.",
+      "medical_background": "Influenza virus infects respiratory tract.",
+      "common_causes": [
+        "Seasonal virus spread"
+      ],
+      "associated_risks": [
+        "Pneumonia",
+        "Dehydration"
+      ],
+      "when_serious": "If breathing difficulty or chest pain develops."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Rest",
+      "Fluids",
+      "Isolate from others"
+    ],
+    "healthy_tips": [
+      "Flu vaccination",
+      "Hand hygiene"
+    ],
+    "medication": [
+      {
+        "name": "Paracetamol",
+        "use": "Reduces fever",
+        "avoid_if": []
+      }
+    ],
+    "doctor_when": [
+      "Shortness of breath",
+      "Chest pain"
+    ]
+  }
+},
+{
+  "category": "Emergency",
+  "condition": "Heat Stroke",
+  "severity": "Severe",
+  "symptoms": [
+    {
+      "name": "heat stroke",
+      "description": "Life-threatening condition where body temperature rises above 104°F (40°C).",
+      "medical_background": "Failure of body temperature regulation due to extreme heat exposure.",
+      "common_causes": [
+        "Extreme heat",
+        "Dehydration"
+      ],
+      "associated_risks": [
+        "Organ failure",
+        "Brain damage"
+      ],
+      "when_serious": "Immediate emergency condition."
+    }
+  ],
+  "guidance": {
+    "home_care": [
+      "Move to cool place",
+      "Apply cold compress"
+    ],
+    "precautions": [
+      "Avoid heat exposure"
+    ],
+    "emergency": [
+      "Call emergency services immediately"
+    ]
+  }
+},
+{
+  "category": "Comparison",
+  "condition": "Common Cold vs Flu",
+  "severity": "Mild to Moderate",
+  "comparison": {
+    "onset": {
+      "cold": "Gradual",
+      "flu": "Sudden"
+    },
+    "fever": {
+      "cold": "Rare or mild",
+      "flu": "Common and high"
+    },
+    "body_aches": {
+      "cold": "Mild",
+      "flu": "Severe"
+    },
+    "fatigue": {
+      "cold": "Mild",
+      "flu": "Extreme"
+    },
+    "complications": {
+      "cold": "Rare",
+      "flu": "Possible pneumonia"
+    }
+  }
+}
+
+]

@@ -1,0 +1,160 @@
+{% extends "base.html" %}
+
+{% block title %}All Conditions - MediGuide{% endblock %}
+
+{% block content %}
+
+<!-- ================= HEADER ================= -->
+<div class="dashboard-header">
+    <h1>📋 All Medical Conditions</h1>
+    <p class="subtitle">
+        Total Conditions: <strong id="count">0</strong>
+    </p>
+</div>
+
+<!-- ================= CARD ================= -->
+<div class="card">
+
+    <!-- 🔎 SEARCH -->
+    <div class="search-box">
+        <input type="text"
+               id="searchInput"
+               placeholder="🔎 Search by condition, category or severity...">
+    </div>
+
+    <!-- 📊 TABLE -->
+    <div class="table-wrapper">
+        <table class="conditions-table">
+            <thead>
+                <tr>
+                    <th>Condition</th>
+                    <th>Category</th>
+                    <th>Severity</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <tr>
+                    <td colspan="3" class="empty-state">
+                        Loading conditions...
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</div>
+
+<script>
+
+let allData = [];
+
+/* ================= FETCH DATA ================= */
+fetch("/all")
+.then(res => res.json())
+.then(data => {
+    allData = data.data || [];
+    document.getElementById("count").innerText = data.total || 0;
+    renderTable(allData);
+})
+.catch(() => {
+    renderEmpty("Unable to load data.");
+});
+
+/* ================= RENDER TABLE ================= */
+function renderTable(data){
+
+    const tbody = document.getElementById("tableBody");
+    if(!tbody) return;
+
+    tbody.innerHTML = "";
+
+    if(data.length === 0){
+        renderEmpty("No conditions found.");
+        return;
+    }
+
+    data.forEach(item => {
+
+        const row = document.createElement("tr");
+        row.classList.add("clickable-row");
+
+        row.innerHTML = `
+            <td class="condition-name">
+                ${item.condition || "Unknown"}
+            </td>
+
+            <td>
+                ${item.category || "General"}
+            </td>
+
+            <td>
+                <span class="severity-pill ${getSeverityClass(item.severity)}">
+                    ${item.severity || "Unknown"}
+                </span>
+            </td>
+        `;
+
+        row.addEventListener("click", () => {
+            const slug = slugify(item.condition);
+            window.location.href = "/condition/" + slug;
+        });
+
+        tbody.appendChild(row);
+    });
+}
+
+/* ================= EMPTY STATE ================= */
+function renderEmpty(message){
+    const tbody = document.getElementById("tableBody");
+    tbody.innerHTML = `
+        <tr>
+            <td colspan="3" class="empty-state">
+                ${message}
+            </td>
+        </tr>
+    `;
+}
+
+/* ================= LIVE SEARCH ================= */
+const searchInput = document.getElementById("searchInput");
+
+if(searchInput){
+    searchInput.addEventListener("input", function(){
+
+        const value = this.value.toLowerCase();
+
+        const filtered = allData.filter(item =>
+            (item.condition || "").toLowerCase().includes(value) ||
+            (item.category || "").toLowerCase().includes(value) ||
+            (item.severity || "").toLowerCase().includes(value)
+        );
+
+        renderTable(filtered);
+    });
+}
+
+/* ================= HELPERS ================= */
+
+function slugify(text){
+    return (text || "")
+        .toLowerCase()
+        .trim()
+        .replace(/\s+/g, "-")
+        .replace(/[()]/g, "");
+}
+
+function getSeverityClass(severity){
+    if(!severity) return "";
+
+    severity = severity.toLowerCase();
+
+    if(severity.includes("mild")) return "sev-mild";
+    if(severity.includes("moderate")) return "sev-moderate";
+    if(severity.includes("severe")) return "sev-severe";
+
+    return "";
+}
+
+</script>
+
+{% endblock %}

@@ -1,0 +1,186 @@
+{% extends "base.html" %}
+
+{% block title %}{{ data.condition }} - MediGuide{% endblock %}
+
+{% block content %}
+
+<div class="card condition-detail-card">
+
+<!-- HEADER -->
+
+<div class="condition-header">
+
+<h1 class="condition-title">
+{{ data.condition }}
+</h1>
+
+<div class="condition-meta">
+
+<span class="badge category-badge">
+{{ data.category }}
+</span>
+
+<span class="badge severity-badge
+{% if "mild" in data.severity|lower %}sev-mild
+{% elif "moderate" in data.severity|lower %}sev-moderate
+{% elif "severe" in data.severity|lower %}sev-severe
+{% endif %}">
+{{ data.severity }}
+</span>
+
+</div>
+
+</div>
+
+
+<!-- MAIN GRID -->
+
+<div class="condition-container">
+
+<!-- Symptoms -->
+
+<div class="section-card">
+
+<h2>Symptoms</h2>
+
+<ul>
+{% for s in data.symptoms %}
+<li>{{ s.name if s.name else s }}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Home Care -->
+
+<div class="section-card">
+
+<h2>Home Care</h2>
+
+<ul>
+{% for h in data.guidance.home_care %}
+<li>{{ h }}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Precautions -->
+
+<div class="section-card">
+
+<h2>Precautions</h2>
+
+<ul>
+{% for p in data.guidance.precautions %}
+<li>{{ p }}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Consult Doctor -->
+
+<div class="section-card">
+
+<h2>Consult Doctor If</h2>
+
+<ul>
+{% for d in data.guidance.doctor_when %}
+<li>{{ d }}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+
+<!-- Medication -->
+
+{% if data.guidance.medication %}
+
+<div class="section-card">
+
+<h2>Medication Notes</h2>
+
+{% for m in data.guidance.medication %}
+
+<div class="med-box">
+
+<strong>{{ m.name }}</strong><br>
+{{ m.use }}
+
+{% if m.avoid_if %}
+<div class="med-avoid">
+Avoid if: {{ m.avoid_if | join(', ') }}
+</div>
+{% endif %}
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endif %}
+
+
+<!-- Emergency -->
+
+{% if data.guidance.emergency %}
+
+<div class="section-card emergency-box">
+
+<h2>🚨 Emergency Warning</h2>
+
+<ul>
+{% for e in data.guidance.emergency %}
+<li>{{ e }}</li>
+{% endfor %}
+</ul>
+
+</div>
+
+{% endif %}
+
+
+<!-- TRUSTED MEDICAL RESOURCES -->
+
+<div class="section-card">
+
+<h2>📚 Trusted Medical Resources</h2>
+
+<div class="resource-links">
+
+<a href="https://www.who.int/search?query={{data.condition}}" target="_blank" class="resource-item">
+🌍 WHO
+<span>World Health Organization</span>
+</a>
+
+<a href="https://www.cdc.gov/search/?query={{data.condition}}" target="_blank" class="resource-item">
+🧪 CDC
+<span>Centers for Disease Control</span>
+</a>
+
+<a href="https://www.mayoclinic.org/search/search-results?q={{data.condition}}" target="_blank" class="resource-item">
+🏥 Mayo Clinic
+<span>Medical Research & Treatment</span>
+</a>
+
+<a href="https://medlineplus.gov/search/?query={{data.condition}}" target="_blank" class="resource-item">
+🧬 MedlinePlus
+<span>US National Library of Medicine</span>
+</a>
+
+</div>
+
+</div>
+
+
+</div> <!-- END GRID -->
+
+</div>
+
+{% endblock %}

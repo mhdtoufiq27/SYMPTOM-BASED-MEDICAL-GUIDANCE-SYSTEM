@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block title %}Browse by Category - MediGuide{% endblock %}
+
+{% block content %}
+
+<!-- ================= HEADER ================= -->
+<div class="dashboard-header">
+    <h1>📂 Browse by Category</h1>
+    <p class="subtitle">
+        Explore medical conditions grouped by category
+    </p>
+</div>
+
+<!-- ================= CATEGORY CARD ================= -->
+<div class="card">
+
+    <div id="categories" class="category-grid">
+
+        <!-- Loading state -->
+        <div class="empty-state">
+            Loading categories...
+        </div>
+
+    </div>
+
+</div>
+
+<script>
+
+fetch("/categories")
+.then(res => res.json())
+.then(data => {
+
+    const container = document.getElementById("categories");
+    container.innerHTML = "";
+
+    const categories = Object.keys(data).sort();
+
+    if(categories.length === 0){
+        container.innerHTML = `
+            <div class="empty-state">
+                No categories available.
+            </div>
+        `;
+        return;
+    }
+
+    categories.forEach(category => {
+
+        const count = data[category]?.length || 0;
+
+        const card = document.createElement("div");
+        card.className = "category-card-box";
+
+        card.innerHTML = `
+            <div class="category-icon">
+                ${getCategoryIcon(category)}
+            </div>
+
+            <div class="category-content">
+                <div class="category-name">
+                    ${category}
+                </div>
+
+                <div class="category-count">
+                    ${count} Condition${count !== 1 ? "s" : ""}
+                </div>
+            </div>
+        `;
+
+        card.addEventListener("click", () => {
+            window.location.href =
+                "/browse?category=" + encodeURIComponent(category);
+        });
+
+        container.appendChild(card);
+    });
+
+})
+.catch(() => {
+    document.getElementById("categories").innerHTML = `
+        <div class="empty-state">
+            Unable to load categories.
+        </div>
+    `;
+});
+
+/* ================= ICON HELPER ================= */
+
+function getCategoryIcon(category){
+
+    category = category.toLowerCase();
+
+    if(category.includes("respiratory")) return "🫁";
+    if(category.includes("cardiac")) return "❤️";
+    if(category.includes("digestive")) return "🍽️";
+    if(category.includes("mental")) return "🧠";
+    if(category.includes("skin")) return "🩹";
+    if(category.includes("eye")) return "👁️";
+    if(category.includes("musculoskeletal")) return "🦴";
+    if(category.includes("renal")) return "🧂";
+    if(category.includes("ent")) return "👂";
+
+    return "📁";
+}
+
+</script>
+
+{% endblock %}
